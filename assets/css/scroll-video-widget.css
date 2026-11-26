@@ -1,0 +1,27 @@
+.elementor-widget-esvw_scroll_video .esvw-video-wrapper {
+	position: relative;
+	overflow: hidden;
+	max-width: 100%;
+}
+
+.elementor-widget-esvw_scroll_video .esvw-scroll-video {
+	display: block;
+	width: 100%;
+	height: 100%;
+}
+
+.elementor-widget-esvw_scroll_video .esvw-embed-frame {
+	display: block;
+	position: absolute;
+	top: 0;
+	left: 0;
+	width: 100%;
+	height: 100%;
+	border: 0;
+}
+
+.elementor-widget-esvw_scroll_video .esvw-editor-placeholder {
+	border: 1px dashed #c3c4c7;
+	padding: 20px;
+	text-align: center;
+}
