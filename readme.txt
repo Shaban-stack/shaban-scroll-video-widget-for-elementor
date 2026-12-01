@@ -5,7 +5,7 @@ Requires at least: 5.8
 Tested up to: 7.1
 Requires PHP: 7.4
 Requires Plugins: elementor
-Stable tag: 1.0.0
+Stable tag: 1.0.1
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -82,6 +82,11 @@ No. Each platform's video loads through its own official embed and player API, t
 
 == Changelog ==
 
+= 1.0.1 =
+* Security: hardened output handling and requests.
+* Tested up to WordPress 7.1.
+* Added the full GPL-2.0 license file.
+
 = 1.0.0 =
 * Initial public release.
 * Scroll Play Video widget for Elementor: plays video only while visible on screen, pauses when out of view.
@@ -92,6 +97,9 @@ No. Each platform's video loads through its own official embed and player API, t
 * Admin instructions page under Settings > Scroll Video Widget.
 
 == Upgrade Notice ==
+
+= 1.0.1 =
+Maintenance and security hardening release. Recommended update.
 
 = 1.0.0 =
 Initial public release.
