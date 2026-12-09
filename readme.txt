@@ -2,7 +2,7 @@
 Contributors: sitebyshaban
 Tags: elementor, video, youtube, vimeo, scroll video
 Requires at least: 5.8
-Tested up to: 7.1
+Tested up to: 7.2
 Requires PHP: 7.4
 Requires Plugins: elementor
 Stable tag: 1.0.1
