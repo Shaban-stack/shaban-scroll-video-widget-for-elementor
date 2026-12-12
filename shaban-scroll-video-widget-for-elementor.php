@@ -3,7 +3,7 @@
  * Plugin Name: Shaban Scroll Video Widget for Elementor
  * Plugin URI: https://wordpress.org/plugins/shaban-scroll-video-widget-for-elementor/
  * Description: Adds an Elementor video widget that plays only when visible on screen and pauses when out of view.
- * Version: 1.0.1
+ * Version: 1.0.2
  * Requires at least: 5.8
  * Requires PHP: 7.4
  * Requires Plugins: elementor
@@ -22,7 +22,7 @@ if ( ! defined( 'ABSPATH' ) ) {
 }
 
 if ( ! defined( 'ESVW_VERSION' ) ) {
-	define( 'ESVW_VERSION', '1.0.1' );
+	define( 'ESVW_VERSION', '1.0.2' );
 }
 
 if ( ! defined( 'ESVW_FILE' ) ) {

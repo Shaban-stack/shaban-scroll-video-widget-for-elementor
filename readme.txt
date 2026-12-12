@@ -5,7 +5,7 @@ Requires at least: 5.8
 Tested up to: 7.2
 Requires PHP: 7.4
 Requires Plugins: elementor
-Stable tag: 1.0.1
+Stable tag: 1.0.2
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -82,6 +82,10 @@ No. Each platform's video loads through its own official embed and player API, t
 
 == Changelog ==
 
+= 1.0.2 =
+* New: a "Rate this plugin" link on the Plugins screen.
+* Tested up to WordPress 7.2 and Elementor 4.4.
+
 = 1.0.1 =
 * Security: hardened output handling and requests.
 * Tested up to WordPress 7.1.
@@ -97,6 +101,9 @@ No. Each platform's video loads through its own official embed and player API, t
 * Admin instructions page under Settings > Scroll Video Widget.
 
 == Upgrade Notice ==
+
+= 1.0.2 =
+Small update: adds a Rate this plugin link. Tested with WordPress 7.2 and Elementor 4.4.
 
 = 1.0.1 =
 Maintenance and security hardening release. Recommended update.
