@@ -71,6 +71,22 @@ final class Shaban_Scroll_Video_Widget_Plugin {
 		add_action( 'plugins_loaded', array( $this, 'init' ) );
 		add_action( 'admin_menu', array( $this, 'register_admin_page' ) );
 		add_action( 'admin_enqueue_scripts', array( $this, 'enqueue_admin_assets' ) );
+		add_filter( 'plugin_row_meta', array( $this, 'row_meta' ), 10, 2 );
+	}
+
+	/**
+	 * Add a "Rate this plugin" link to this plugin's row on the Plugins screen.
+	 *
+	 * @param string[] $links Links shown under the plugin description.
+	 * @param string   $file  Plugin file path relative to the plugins folder.
+	 * @return string[]
+	 */
+	public function row_meta( $links, $file ) {
+		if ( plugin_basename( ESVW_FILE ) === $file ) {
+			$links[] = '<a href="' . esc_url( 'https://wordpress.org/support/plugin/shaban-scroll-video-widget-for-elementor/reviews/#new-post' ) . '" target="_blank" rel="noopener">' . esc_html__( 'Rate this plugin', 'shaban-scroll-video-widget-for-elementor' ) . ' <span style="color:#ffb900" aria-hidden="true">★★★★★</span></a>';
+		}
+
+		return $links;
 	}
 
 	/**
